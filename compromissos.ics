@@ -1550,4 +1550,16 @@ ACTION:DISPLAY
 DESCRIPTION:Lembrete (Matheus): cabelo do Antônio
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:20261215-diahiagonovemtrabalh@agenda.matheus
+DTSTAMP:20261201T141646
+DTSTART:20261215T073000
+DTEND:20261215T073000
+SUMMARY:[Andressa] Dia Hiago não vem trabalhar Treinamento no posto h
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Lembrete (Andressa): Dia Hiago não vem trabalhar Treinamento no posto h
+END:VALARM
+END:VEVENT
 END:VCALENDAR
