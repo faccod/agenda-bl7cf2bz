@@ -1646,4 +1646,16 @@ ACTION:DISPLAY
 DESCRIPTION:Lembrete (Andressa): Dia às fazer unha dos pés Andressa
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:20261222-diafazerunhasdamoand@agenda.matheus
+DTSTAMP:20261214T115406
+DTSTART:20261222T090000
+DTEND:20261222T090000
+SUMMARY:[Andressa] Dia fazer unhas da mão Andressa
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Lembrete (Andressa): Dia fazer unhas da mão Andressa
+END:VALARM
+END:VEVENT
 END:VCALENDAR
