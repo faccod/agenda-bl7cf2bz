@@ -1670,4 +1670,16 @@ ACTION:DISPLAY
 DESCRIPTION:Lembrete (Andressa): Dia às Depilação para viajar Andressa
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:20261216-diaexamedevistasobra@agenda.matheus
+DTSTAMP:20261214T115950
+DTSTART:20261216T143000
+DTEND:20261216T143000
+SUMMARY:[Andressa] Dia Exame de vista Sobrancelha as
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Lembrete (Andressa): Dia Exame de vista Sobrancelha as
+END:VALARM
+END:VEVENT
 END:VCALENDAR
