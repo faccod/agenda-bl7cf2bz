@@ -1706,4 +1706,16 @@ ACTION:DISPLAY
 DESCRIPTION:Lembrete (Andressa): Dia Consulta do cardiologista Antonio dra Deise às
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:20261217-trocaralmpadadalojad@agenda.matheus
+DTSTAMP:20261216T190633
+DTSTART:20261217T070000
+DTEND:20261217T070000
+SUMMARY:[Andressa] Trocar a lâmpada da loja Dia
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Lembrete (Andressa): Trocar a lâmpada da loja Dia
+END:VALARM
+END:VEVENT
 END:VCALENDAR
