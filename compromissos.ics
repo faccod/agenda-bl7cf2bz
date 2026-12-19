@@ -1766,4 +1766,16 @@ ACTION:DISPLAY
 DESCRIPTION:Lembrete (Matheus): pod Maria st
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:20261219-comprarremdiodascach@agenda.matheus
+DTSTAMP:20261218T230417
+DTSTART:20261219T110000
+DTEND:20261219T110000
+SUMMARY:[Andressa] Comprar remédio das cachorros pulga e carrapato As
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Lembrete (Andressa): Comprar remédio das cachorros pulga e carrapato As
+END:VALARM
+END:VEVENT
 END:VCALENDAR
