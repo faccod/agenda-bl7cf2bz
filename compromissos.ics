@@ -1802,4 +1802,16 @@ ACTION:DISPLAY
 DESCRIPTION:Lembrete (Andressa): Olhar na conta se debitou a conta de energia da casa no valor 178,43 Dia
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:20261223-levarventiladorst@agenda.matheus
+DTSTAMP:20261222T173647
+DTSTART:20261223T080000
+DTEND:20261223T080000
+SUMMARY:[Matheus] levar ventilador ST
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Lembrete (Matheus): levar ventilador ST
+END:VALARM
+END:VEVENT
 END:VCALENDAR
